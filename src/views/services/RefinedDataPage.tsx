@@ -86,7 +86,7 @@ const RefinedDataPage: React.FC = () => {
         setError(null);
 
         const response = await fetch(
-          `${import.meta.env.VITE_REACT_APP_API_URL}/api/v1/data/get`
+          `${process.env.NEXT_PUBLIC_REACT_APP_API_URL}/api/v1/data/get`
         );
         if (!response.ok) throw new Error("Failed to fetch data");
 

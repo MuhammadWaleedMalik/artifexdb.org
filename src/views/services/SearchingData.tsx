@@ -37,7 +37,7 @@ const SearchingData: React.FC = () => {
     setLoading(true);
     setNotification(null);
 
-    const apiUrl = import.meta.env.VITE_REACT_APP_API_URL;
+    const apiUrl = process.env.NEXT_PUBLIC_REACT_APP_API_URL;
     if (!apiUrl) {
       setNotification({
         type: "error",
